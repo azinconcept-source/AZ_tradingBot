@@ -1,0 +1,311 @@
+2026-03-18 00:57:26  INFO      forex_bot — Verification suite test entry
+2026-03-18 00:58:45  INFO      forex_bot — Verification suite test entry
+2026-03-18 01:49:26  INFO      forex_bot — Bot started | Account: 209373001 | Broker: Exness Technologies Ltd | Balance: $1,046.84 | Pairs: 8
+2026-03-18 01:49:27  INFO      forex_bot — Scan start — 00:49 UTC — 8 pairs
+2026-03-18 01:49:41  INFO      forex_bot — Scan complete.
+2026-03-18 01:50:41  INFO      forex_bot — Scan start — 00:50 UTC — 8 pairs
+2026-03-18 01:50:57  INFO      forex_bot — Scan complete.
+2026-03-18 01:51:57  INFO      forex_bot — Scan start — 00:51 UTC — 8 pairs
+2026-03-18 01:52:13  INFO      forex_bot — Scan complete.
+2026-03-18 01:53:13  INFO      forex_bot — Scan start — 00:53 UTC — 8 pairs
+2026-03-18 01:53:29  INFO      forex_bot — Scan complete.
+2026-03-18 01:54:29  INFO      forex_bot — Scan start — 00:54 UTC — 8 pairs
+2026-03-18 01:54:42  INFO      forex_bot — Scan complete.
+2026-03-18 01:55:42  INFO      forex_bot — Scan start — 00:55 UTC — 8 pairs
+2026-03-18 01:55:56  INFO      forex_bot — Scan complete.
+2026-03-18 01:56:56  INFO      forex_bot — Scan start — 00:56 UTC — 8 pairs
+2026-03-18 01:57:10  INFO      forex_bot — Scan complete.
+2026-03-18 01:58:10  INFO      forex_bot — Scan start — 00:58 UTC — 8 pairs
+2026-03-18 01:58:24  INFO      forex_bot — Scan complete.
+2026-03-18 01:59:24  INFO      forex_bot — Scan start — 00:59 UTC — 8 pairs
+2026-03-18 01:59:38  INFO      forex_bot — Scan complete.
+2026-03-18 02:00:38  INFO      forex_bot — Scan start — 01:00 UTC — 8 pairs
+2026-03-18 02:00:57  INFO      forex_bot — Scan complete.
+2026-03-18 02:01:57  INFO      forex_bot — Scan start — 01:01 UTC — 8 pairs
+2026-03-18 02:02:14  INFO      forex_bot — Scan complete.
+2026-03-18 02:03:14  INFO      forex_bot — Scan start — 01:03 UTC — 8 pairs
+2026-03-18 02:03:35  INFO      forex_bot — Scan complete.
+2026-03-18 02:04:04  INFO      forex_bot — Bot started | Account: 209373001 | Broker: Exness Technologies Ltd | Balance: $1,046.84 | Pairs: 8
+2026-03-18 02:04:06  INFO      forex_bot — Scan start — 01:04 UTC — 8 pairs
+2026-03-18 02:04:29  INFO      forex_bot — Scan complete.
+2026-03-18 02:05:29  INFO      forex_bot — Scan start — 01:05 UTC — 8 pairs
+2026-03-18 02:05:53  INFO      forex_bot — Scan complete.
+2026-03-18 02:06:53  INFO      forex_bot — Scan start — 01:06 UTC — 8 pairs
+2026-03-18 02:07:11  INFO      forex_bot — Scan complete.
+2026-03-18 02:08:11  INFO      forex_bot — Scan start — 01:08 UTC — 8 pairs
+2026-03-18 02:08:30  INFO      forex_bot — Scan complete.
+2026-03-18 02:09:30  INFO      forex_bot — Scan start — 01:09 UTC — 8 pairs
+2026-03-18 02:09:45  INFO      forex_bot — Scan complete.
+2026-03-18 02:10:45  INFO      forex_bot — Scan start — 01:10 UTC — 8 pairs
+2026-03-18 02:11:03  INFO      forex_bot — Scan complete.
+2026-03-18 02:12:03  INFO      forex_bot — Scan start — 01:12 UTC — 8 pairs
+2026-03-18 02:12:26  INFO      forex_bot — Scan complete.
+2026-03-18 02:13:26  INFO      forex_bot — Scan start — 01:13 UTC — 8 pairs
+2026-03-18 02:13:48  INFO      forex_bot — Scan complete.
+2026-03-18 02:14:48  INFO      forex_bot — Scan start — 01:14 UTC — 8 pairs
+2026-03-18 02:15:03  INFO      forex_bot — Scan complete.
+2026-03-18 02:16:03  INFO      forex_bot — Scan start — 01:16 UTC — 8 pairs
+2026-03-18 02:16:23  INFO      forex_bot — Scan complete.
+2026-03-18 02:17:23  INFO      forex_bot — Scan start — 01:17 UTC — 8 pairs
+2026-03-18 02:17:43  INFO      forex_bot — Scan complete.
+2026-03-18 02:18:43  INFO      forex_bot — Scan start — 01:18 UTC — 8 pairs
+2026-03-18 02:18:59  INFO      forex_bot — Scan complete.
+2026-03-18 02:19:59  INFO      forex_bot — Scan start — 01:19 UTC — 8 pairs
+2026-03-18 02:20:13  INFO      forex_bot — Scan complete.
+2026-03-18 02:21:13  INFO      forex_bot — Scan start — 01:21 UTC — 8 pairs
+2026-03-18 02:21:30  INFO      forex_bot — Scan complete.
+2026-03-18 02:22:30  INFO      forex_bot — Scan start — 01:22 UTC — 8 pairs
+2026-03-18 02:22:45  INFO      forex_bot — Scan complete.
+2026-03-18 02:23:45  INFO      forex_bot — Scan start — 01:23 UTC — 8 pairs
+2026-03-18 02:23:59  INFO      forex_bot — Scan complete.
+2026-03-18 02:24:59  INFO      forex_bot — Scan start — 01:24 UTC — 8 pairs
+2026-03-18 02:25:16  INFO      forex_bot — Scan complete.
+2026-03-18 02:26:16  INFO      forex_bot — Scan start — 01:26 UTC — 8 pairs
+2026-03-18 02:26:33  INFO      forex_bot — Scan complete.
+2026-03-18 02:27:33  INFO      forex_bot — Scan start — 01:27 UTC — 8 pairs
+2026-03-18 02:27:50  INFO      forex_bot — Scan complete.
+2026-03-18 02:28:50  INFO      forex_bot — Scan start — 01:28 UTC — 8 pairs
+2026-03-18 02:29:11  INFO      forex_bot — Scan complete.
+2026-03-18 02:30:11  INFO      forex_bot — Scan start — 01:30 UTC — 8 pairs
+2026-03-18 02:30:30  INFO      forex_bot — Scan complete.
+2026-03-18 02:31:30  INFO      forex_bot — Scan start — 01:31 UTC — 8 pairs
+2026-03-18 02:31:47  INFO      forex_bot — Scan complete.
+2026-03-18 02:32:47  INFO      forex_bot — Scan start — 01:32 UTC — 8 pairs
+2026-03-18 02:33:04  INFO      forex_bot — Scan complete.
+2026-03-18 02:34:04  INFO      forex_bot — Scan start — 01:34 UTC — 8 pairs
+2026-03-18 02:34:22  INFO      forex_bot — Scan complete.
+2026-03-18 02:35:22  INFO      forex_bot — Scan start — 01:35 UTC — 8 pairs
+2026-03-18 02:35:41  INFO      forex_bot — Scan complete.
+2026-03-18 02:36:41  INFO      forex_bot — Scan start — 01:36 UTC — 8 pairs
+2026-03-18 02:37:02  INFO      forex_bot — Scan complete.
+2026-03-18 02:38:02  INFO      forex_bot — Scan start — 01:38 UTC — 8 pairs
+2026-03-18 02:38:20  INFO      forex_bot — Scan complete.
+2026-03-18 02:39:20  INFO      forex_bot — Scan start — 01:39 UTC — 8 pairs
+2026-03-18 02:39:35  INFO      forex_bot — Scan complete.
+2026-03-18 02:40:35  INFO      forex_bot — Scan start — 01:40 UTC — 8 pairs
+2026-03-18 02:40:53  INFO      forex_bot — Scan complete.
+2026-03-18 02:41:53  INFO      forex_bot — Scan start — 01:41 UTC — 8 pairs
+2026-03-18 02:42:06  INFO      forex_bot — Scan complete.
+2026-03-18 02:43:06  INFO      forex_bot — Scan start — 01:43 UTC — 8 pairs
+2026-03-18 02:43:20  INFO      forex_bot — Scan complete.
+2026-03-18 02:44:20  INFO      forex_bot — Scan start — 01:44 UTC — 8 pairs
+2026-03-18 02:44:33  INFO      forex_bot — Scan complete.
+2026-03-18 02:45:34  INFO      forex_bot — Scan start — 01:45 UTC — 8 pairs
+2026-03-18 02:45:47  INFO      forex_bot — Scan complete.
+2026-03-18 02:46:48  INFO      forex_bot — Scan start — 01:46 UTC — 8 pairs
+2026-03-18 02:47:02  INFO      forex_bot — Scan complete.
+2026-03-18 02:48:02  INFO      forex_bot — Scan start — 01:48 UTC — 8 pairs
+2026-03-18 02:48:14  INFO      forex_bot — Scan complete.
+2026-03-18 02:49:14  INFO      forex_bot — Scan start — 01:49 UTC — 8 pairs
+2026-03-18 02:49:31  INFO      forex_bot — Scan complete.
+2026-03-18 02:50:31  INFO      forex_bot — Scan start — 01:50 UTC — 8 pairs
+2026-03-18 02:50:45  INFO      forex_bot — Scan complete.
+2026-03-18 02:51:45  INFO      forex_bot — Scan start — 01:51 UTC — 8 pairs
+2026-03-18 02:51:59  INFO      forex_bot — Scan complete.
+2026-03-18 02:52:59  INFO      forex_bot — Scan start — 01:52 UTC — 8 pairs
+2026-03-18 02:53:13  INFO      forex_bot — Scan complete.
+2026-03-18 02:54:13  INFO      forex_bot — Scan start — 01:54 UTC — 8 pairs
+2026-03-18 02:54:28  INFO      forex_bot — Scan complete.
+2026-03-18 02:55:28  INFO      forex_bot — Scan start — 01:55 UTC — 8 pairs
+2026-03-18 02:55:44  INFO      forex_bot — Scan complete.
+2026-03-18 02:56:44  INFO      forex_bot — Scan start — 01:56 UTC — 8 pairs
+2026-03-18 02:57:00  INFO      forex_bot — Scan complete.
+2026-03-18 02:58:00  INFO      forex_bot — Scan start — 01:58 UTC — 8 pairs
+2026-03-18 02:58:12  INFO      forex_bot — Scan complete.
+2026-03-18 02:59:12  INFO      forex_bot — Scan start — 01:59 UTC — 8 pairs
+2026-03-18 02:59:24  INFO      forex_bot — Scan complete.
+2026-03-18 03:00:24  INFO      forex_bot — Scan start — 02:00 UTC — 8 pairs
+2026-03-18 03:00:39  INFO      forex_bot — Scan complete.
+2026-03-18 03:01:40  INFO      forex_bot — Scan start — 02:01 UTC — 8 pairs
+2026-03-18 03:01:53  INFO      forex_bot — Scan complete.
+2026-03-18 03:02:53  INFO      forex_bot — Scan start — 02:02 UTC — 8 pairs
+2026-03-18 03:03:06  INFO      forex_bot — Scan complete.
+2026-03-18 03:04:06  INFO      forex_bot — Scan start — 02:04 UTC — 8 pairs
+2026-03-18 03:04:21  INFO      forex_bot — Scan complete.
+2026-03-18 03:05:21  INFO      forex_bot — Scan start — 02:05 UTC — 8 pairs
+2026-03-18 03:05:35  INFO      forex_bot — Scan complete.
+2026-03-18 03:06:35  INFO      forex_bot — Scan start — 02:06 UTC — 8 pairs
+2026-03-18 03:06:55  INFO      forex_bot — Scan complete.
+2026-03-18 03:07:55  INFO      forex_bot — Scan start — 02:07 UTC — 8 pairs
+2026-03-18 03:08:07  INFO      forex_bot — Scan complete.
+2026-03-18 03:09:07  INFO      forex_bot — Scan start — 02:09 UTC — 8 pairs
+2026-03-18 03:09:20  INFO      forex_bot — Scan complete.
+2026-03-18 03:10:20  INFO      forex_bot — Scan start — 02:10 UTC — 8 pairs
+2026-03-18 03:10:33  INFO      forex_bot — Scan complete.
+2026-03-18 03:11:33  INFO      forex_bot — Scan start — 02:11 UTC — 8 pairs
+2026-03-18 03:11:47  INFO      forex_bot — Scan complete.
+2026-03-18 03:12:47  INFO      forex_bot — Scan start — 02:12 UTC — 8 pairs
+2026-03-18 03:13:06  INFO      forex_bot — Scan complete.
+2026-03-18 03:14:06  INFO      forex_bot — Scan start — 02:14 UTC — 8 pairs
+2026-03-18 03:14:19  INFO      forex_bot — Scan complete.
+2026-03-18 03:15:19  INFO      forex_bot — Scan start — 02:15 UTC — 8 pairs
+2026-03-18 03:15:33  INFO      forex_bot — Scan complete.
+2026-03-18 03:16:33  INFO      forex_bot — Scan start — 02:16 UTC — 8 pairs
+2026-03-18 03:16:46  INFO      forex_bot — Scan complete.
+2026-03-18 03:17:46  INFO      forex_bot — Scan start — 02:17 UTC — 8 pairs
+2026-03-18 03:17:59  INFO      forex_bot — Scan complete.
+2026-03-18 03:18:59  INFO      forex_bot — Scan start — 02:18 UTC — 8 pairs
+2026-03-18 03:19:16  INFO      forex_bot — Scan complete.
+2026-03-18 03:20:16  INFO      forex_bot — Scan start — 02:20 UTC — 8 pairs
+2026-03-18 03:20:33  INFO      forex_bot — Scan complete.
+2026-03-18 03:21:33  INFO      forex_bot — Scan start — 02:21 UTC — 8 pairs
+2026-03-18 03:21:49  INFO      forex_bot — Scan complete.
+2026-03-18 03:22:49  INFO      forex_bot — Scan start — 02:22 UTC — 8 pairs
+2026-03-18 03:23:07  INFO      forex_bot — Scan complete.
+2026-03-18 03:24:07  INFO      forex_bot — Scan start — 02:24 UTC — 8 pairs
+2026-03-18 03:24:22  INFO      forex_bot — Scan complete.
+2026-03-18 03:25:22  INFO      forex_bot — Scan start — 02:25 UTC — 8 pairs
+2026-03-18 03:25:39  INFO      forex_bot — Scan complete.
+2026-03-18 03:26:39  INFO      forex_bot — Scan start — 02:26 UTC — 8 pairs
+2026-03-18 03:26:55  INFO      forex_bot — Scan complete.
+2026-03-18 03:27:55  INFO      forex_bot — Scan start — 02:27 UTC — 8 pairs
+2026-03-18 03:28:09  INFO      forex_bot — Scan complete.
+2026-03-18 03:29:09  INFO      forex_bot — Scan start — 02:29 UTC — 8 pairs
+2026-03-18 03:29:29  INFO      forex_bot — Scan complete.
+2026-03-18 03:30:29  INFO      forex_bot — Scan start — 02:30 UTC — 8 pairs
+2026-03-18 03:30:43  INFO      forex_bot — Scan complete.
+2026-03-18 03:31:54  INFO      forex_bot — Bot started | Account: 209373001 | Broker: Exness Technologies Ltd | Balance: $1,046.84 | Pairs: 8
+2026-03-18 03:31:56  WARNING   forex_bot — Kill switch RESET by operator — monitor closely
+2026-03-18 03:31:56  INFO      forex_bot — FORCE SCAN triggered from dashboard (Request time: 2026-03-18T01:11:51.125475+00:00)
+2026-03-18 03:31:56  INFO      forex_bot — Scan start — 02:31 UTC — 8 pairs
+2026-03-18 03:34:06  INFO      forex_bot — Bot started | Account: 209373001 | Broker: Exness Technologies Ltd | Balance: $1,046.84 | Pairs: 8
+2026-03-18 03:34:08  INFO      forex_bot — Scan start — 02:34 UTC — 8 pairs
+2026-03-18 22:07:27  INFO      forex_bot — Bot started | Account: 209373001 | Broker: Exness Technologies Ltd | Balance: $1,046.84 | Pairs: 8
+2026-03-18 22:07:35  INFO      forex_bot — Scan start — 21:07 UTC — 8 pairs
+2026-03-18 22:44:32  INFO      forex_bot — Bot started | Account: 209373001 | Broker: Exness Technologies Ltd | Balance: $1,046.84 | Pairs: 8
+2026-03-18 22:44:33  INFO      forex_bot — Scan start — 21:44 UTC — 8 pairs
+2026-03-18 22:44:41  INFO      forex_bot — Scan complete.
+2026-03-18 22:45:41  INFO      forex_bot — Scan start — 21:45 UTC — 8 pairs
+2026-03-18 22:45:48  INFO      forex_bot — Scan complete.
+2026-03-18 22:46:48  INFO      forex_bot — Scan start — 21:46 UTC — 8 pairs
+2026-03-18 22:46:55  INFO      forex_bot — Scan complete.
+2026-03-18 22:47:55  INFO      forex_bot — Scan start — 21:47 UTC — 8 pairs
+2026-03-18 22:48:01  INFO      forex_bot — Scan complete.
+2026-03-18 22:49:01  INFO      forex_bot — Scan start — 21:49 UTC — 8 pairs
+2026-03-18 22:49:07  INFO      forex_bot — Scan complete.
+2026-03-18 22:50:07  INFO      forex_bot — Scan start — 21:50 UTC — 8 pairs
+2026-03-18 22:50:14  INFO      forex_bot — Scan complete.
+2026-03-18 22:51:14  INFO      forex_bot — Scan start — 21:51 UTC — 8 pairs
+2026-03-18 22:51:19  INFO      forex_bot — Scan complete.
+2026-03-18 22:52:20  INFO      forex_bot — Scan start — 21:52 UTC — 8 pairs
+2026-03-18 22:52:25  INFO      forex_bot — Scan complete.
+2026-03-18 22:53:25  INFO      forex_bot — Scan start — 21:53 UTC — 8 pairs
+2026-03-18 22:53:32  INFO      forex_bot — Scan complete.
+2026-03-18 22:54:32  INFO      forex_bot — Scan start — 21:54 UTC — 8 pairs
+2026-03-18 22:54:38  INFO      forex_bot — Scan complete.
+2026-03-18 22:55:38  INFO      forex_bot — Scan start — 21:55 UTC — 8 pairs
+2026-03-18 22:55:44  INFO      forex_bot — Scan complete.
+2026-03-18 22:56:44  INFO      forex_bot — Scan start — 21:56 UTC — 8 pairs
+2026-03-18 22:56:50  INFO      forex_bot — Scan complete.
+2026-03-18 22:57:50  INFO      forex_bot — Scan start — 21:57 UTC — 8 pairs
+2026-03-18 22:57:55  INFO      forex_bot — Scan complete.
+2026-03-18 22:58:56  INFO      forex_bot — Scan start — 21:58 UTC — 8 pairs
+2026-03-18 22:59:01  INFO      forex_bot — Scan complete.
+2026-03-18 23:00:01  INFO      forex_bot — Scan start — 22:00 UTC — 8 pairs
+2026-03-18 23:00:08  INFO      forex_bot — Scan complete.
+2026-03-18 23:01:08  INFO      forex_bot — Scan start — 22:01 UTC — 8 pairs
+2026-03-18 23:01:13  INFO      forex_bot — Scan complete.
+2026-03-18 23:02:13  INFO      forex_bot — Scan start — 22:02 UTC — 8 pairs
+2026-03-18 23:02:19  INFO      forex_bot — Scan complete.
+2026-03-18 23:03:19  INFO      forex_bot — Scan start — 22:03 UTC — 8 pairs
+2026-03-18 23:03:25  INFO      forex_bot — Scan complete.
+2026-03-18 23:04:25  INFO      forex_bot — Scan start — 22:04 UTC — 8 pairs
+2026-03-18 23:04:31  INFO      forex_bot — Scan complete.
+2026-03-18 23:05:31  INFO      forex_bot — Scan start — 22:05 UTC — 8 pairs
+2026-03-18 23:05:37  INFO      forex_bot — Scan complete.
+2026-03-18 23:06:37  INFO      forex_bot — Scan start — 22:06 UTC — 8 pairs
+2026-03-18 23:06:43  INFO      forex_bot — Scan complete.
+2026-03-18 23:07:43  INFO      forex_bot — Scan start — 22:07 UTC — 8 pairs
+2026-03-18 23:07:49  INFO      forex_bot — Scan complete.
+2026-03-18 23:08:49  INFO      forex_bot — Scan start — 22:08 UTC — 8 pairs
+2026-03-18 23:08:55  INFO      forex_bot — Scan complete.
+2026-03-18 23:09:55  INFO      forex_bot — Scan start — 22:09 UTC — 8 pairs
+2026-03-18 23:10:01  INFO      forex_bot — Scan complete.
+2026-03-18 23:11:01  INFO      forex_bot — Scan start — 22:11 UTC — 8 pairs
+2026-03-18 23:11:07  INFO      forex_bot — Scan complete.
+2026-03-18 23:12:07  INFO      forex_bot — Scan start — 22:12 UTC — 8 pairs
+2026-03-18 23:12:12  INFO      forex_bot — Scan complete.
+2026-03-18 23:13:13  INFO      forex_bot — Scan start — 22:13 UTC — 8 pairs
+2026-03-18 23:13:19  INFO      forex_bot — Scan complete.
+2026-03-18 23:14:19  INFO      forex_bot — Scan start — 22:14 UTC — 8 pairs
+2026-03-18 23:14:25  INFO      forex_bot — Scan complete.
+2026-03-18 23:15:25  INFO      forex_bot — Scan start — 22:15 UTC — 8 pairs
+2026-03-18 23:15:30  INFO      forex_bot — Scan complete.
+2026-03-18 23:16:30  INFO      forex_bot — Scan start — 22:16 UTC — 8 pairs
+2026-03-18 23:16:36  INFO      forex_bot — Scan complete.
+2026-03-18 23:17:36  INFO      forex_bot — Scan start — 22:17 UTC — 8 pairs
+2026-03-18 23:17:42  INFO      forex_bot — Scan complete.
+2026-03-18 23:18:42  INFO      forex_bot — Scan start — 22:18 UTC — 8 pairs
+2026-03-18 23:18:48  INFO      forex_bot — Scan complete.
+2026-03-18 23:19:48  INFO      forex_bot — Scan start — 22:19 UTC — 8 pairs
+2026-03-18 23:19:53  INFO      forex_bot — Scan complete.
+2026-03-18 23:20:53  INFO      forex_bot — Scan start — 22:20 UTC — 8 pairs
+2026-03-18 23:21:00  INFO      forex_bot — Scan complete.
+2026-03-18 23:22:00  INFO      forex_bot — Scan start — 22:22 UTC — 8 pairs
+2026-03-18 23:22:06  INFO      forex_bot — Scan complete.
+2026-03-18 23:23:06  INFO      forex_bot — Scan start — 22:23 UTC — 8 pairs
+2026-03-18 23:23:12  INFO      forex_bot — Scan complete.
+2026-03-18 23:24:12  INFO      forex_bot — Scan start — 22:24 UTC — 8 pairs
+2026-03-18 23:24:17  INFO      forex_bot — Scan complete.
+2026-03-18 23:25:17  INFO      forex_bot — Scan start — 22:25 UTC — 8 pairs
+2026-03-18 23:25:23  INFO      forex_bot — Scan complete.
+2026-03-18 23:26:23  INFO      forex_bot — Scan start — 22:26 UTC — 8 pairs
+2026-03-18 23:26:29  INFO      forex_bot — Scan complete.
+2026-03-18 23:27:29  INFO      forex_bot — Scan start — 22:27 UTC — 8 pairs
+2026-03-18 23:27:35  INFO      forex_bot — Scan complete.
+2026-03-18 23:28:35  INFO      forex_bot — Scan start — 22:28 UTC — 8 pairs
+2026-03-18 23:28:42  INFO      forex_bot — Scan complete.
+2026-03-18 23:29:42  INFO      forex_bot — Scan start — 22:29 UTC — 8 pairs
+2026-03-18 23:29:48  INFO      forex_bot — Scan complete.
+2026-03-18 23:30:48  INFO      forex_bot — Scan start — 22:30 UTC — 8 pairs
+2026-03-18 23:30:54  INFO      forex_bot — Scan complete.
+2026-03-18 23:31:54  INFO      forex_bot — Scan start — 22:31 UTC — 8 pairs
+2026-03-18 23:32:00  INFO      forex_bot — Scan complete.
+2026-03-18 23:33:00  INFO      forex_bot — Scan start — 22:33 UTC — 8 pairs
+2026-03-18 23:33:06  INFO      forex_bot — Scan complete.
+2026-03-18 23:34:06  INFO      forex_bot — Scan start — 22:34 UTC — 8 pairs
+2026-03-18 23:34:12  INFO      forex_bot — Scan complete.
+2026-03-18 23:35:12  INFO      forex_bot — Scan start — 22:35 UTC — 8 pairs
+2026-03-18 23:35:18  INFO      forex_bot — Scan complete.
+2026-03-18 23:36:18  INFO      forex_bot — Scan start — 22:36 UTC — 8 pairs
+2026-03-18 23:36:24  INFO      forex_bot — Scan complete.
+2026-03-18 23:37:24  INFO      forex_bot — Scan start — 22:37 UTC — 8 pairs
+2026-03-18 23:37:30  INFO      forex_bot — Scan complete.
+2026-03-18 23:38:30  INFO      forex_bot — Scan start — 22:38 UTC — 8 pairs
+2026-03-18 23:38:36  INFO      forex_bot — Scan complete.
+2026-03-18 23:39:36  INFO      forex_bot — Scan start — 22:39 UTC — 8 pairs
+2026-03-18 23:39:42  INFO      forex_bot — Scan complete.
+2026-03-18 23:40:42  INFO      forex_bot — Scan start — 22:40 UTC — 8 pairs
+2026-03-18 23:40:48  INFO      forex_bot — Scan complete.
+2026-03-18 23:41:48  INFO      forex_bot — Scan start — 22:41 UTC — 8 pairs
+2026-03-18 23:41:54  INFO      forex_bot — Scan complete.
+2026-03-18 23:42:54  INFO      forex_bot — Scan start — 22:42 UTC — 8 pairs
+2026-03-18 23:43:01  INFO      forex_bot — Scan complete.
+2026-03-18 23:44:01  INFO      forex_bot — Scan start — 22:44 UTC — 8 pairs
+2026-03-18 23:44:07  INFO      forex_bot — Scan complete.
+2026-03-18 23:45:07  INFO      forex_bot — Scan start — 22:45 UTC — 8 pairs
+2026-03-18 23:45:13  INFO      forex_bot — Scan complete.
+2026-03-18 23:46:13  INFO      forex_bot — Scan start — 22:46 UTC — 8 pairs
+2026-03-18 23:46:19  INFO      forex_bot — Scan complete.
+2026-03-18 23:47:19  INFO      forex_bot — Scan start — 22:47 UTC — 8 pairs
+2026-03-18 23:47:25  INFO      forex_bot — Scan complete.
+2026-03-18 23:48:25  INFO      forex_bot — Scan start — 22:48 UTC — 8 pairs
+2026-03-18 23:48:30  INFO      forex_bot — Scan complete.
+2026-03-18 23:49:30  INFO      forex_bot — Scan start — 22:49 UTC — 8 pairs
+2026-03-18 23:49:36  INFO      forex_bot — Scan complete.
+2026-03-18 23:50:36  INFO      forex_bot — Scan start — 22:50 UTC — 8 pairs
+2026-03-18 23:50:42  INFO      forex_bot — Scan complete.
+2026-03-18 23:51:42  INFO      forex_bot — Scan start — 22:51 UTC — 8 pairs
+2026-03-18 23:51:48  INFO      forex_bot — Scan complete.
+2026-03-18 23:52:48  INFO      forex_bot — Scan start — 22:52 UTC — 8 pairs
+2026-03-18 23:52:55  INFO      forex_bot — Scan complete.
+2026-03-18 23:53:55  INFO      forex_bot — Scan start — 22:53 UTC — 8 pairs
+2026-03-18 23:54:00  INFO      forex_bot — Scan complete.
+2026-03-18 23:55:00  INFO      forex_bot — Scan start — 22:55 UTC — 8 pairs
+2026-03-18 23:55:06  INFO      forex_bot — Scan complete.
+2026-03-18 23:56:06  INFO      forex_bot — Scan start — 22:56 UTC — 8 pairs
+2026-03-18 23:56:12  INFO      forex_bot — Scan complete.
+2026-03-18 23:57:12  INFO      forex_bot — Scan start — 22:57 UTC — 8 pairs
+2026-03-18 23:57:18  INFO      forex_bot — Scan complete.
+2026-03-18 23:58:18  INFO      forex_bot — Scan start — 22:58 UTC — 8 pairs
+2026-03-18 23:58:24  INFO      forex_bot — Scan complete.

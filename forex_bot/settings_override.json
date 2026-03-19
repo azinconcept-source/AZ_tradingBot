@@ -1,0 +1,19 @@
+{
+  "risk_limits": {
+    "mode": "ai",
+    "risk_pct": 0.005,
+    "max_daily_loss_pct": 0.02,
+    "max_open_trades": 4
+  },
+  "strategy_targets": {
+    "mode": "ai",
+    "atr_sl_mult": 1.5,
+    "rr_tp1": 1.5,
+    "rr_tp2": 3.0,
+    "min_signal_strength": 2
+  },
+  "paused": false,
+  "last_force_scan": null,
+  "reset_kill": false,
+  "close_all": false
+}

@@ -1,0 +1,69 @@
+{
+  "last_update": "2026-03-18T22:58:24.698461+00:00",
+  "pairs": [
+    {
+      "sym": "EURUSDm",
+      "price": "1.14565",
+      "mtf": "bearish",
+      "news": "CLEAR",
+      "signal": "none",
+      "sig": "Waiting for candle close"
+    },
+    {
+      "sym": "GBPUSDm",
+      "price": "1.32591",
+      "mtf": "bearish",
+      "news": "CLEAR",
+      "signal": "none",
+      "sig": "Waiting for candle close"
+    },
+    {
+      "sym": "USDJPYm",
+      "price": "159.75900",
+      "mtf": "bullish",
+      "news": "CLEAR",
+      "signal": "none",
+      "sig": "Waiting for candle close"
+    },
+    {
+      "sym": "AUDUSDm",
+      "price": "0.70249",
+      "mtf": "bullish",
+      "news": "CLEAR",
+      "signal": "none",
+      "sig": "Waiting for candle close"
+    },
+    {
+      "sym": "NZDUSDm",
+      "price": "0.57884",
+      "mtf": "bearish",
+      "news": "CLEAR",
+      "signal": "none",
+      "sig": "Waiting for candle close"
+    },
+    {
+      "sym": "USDCADm",
+      "price": "1.37343",
+      "mtf": "bearish",
+      "news": "CLEAR",
+      "signal": "none",
+      "sig": "Waiting for candle close"
+    },
+    {
+      "sym": "USDCHFm",
+      "price": "0.79284",
+      "mtf": "neutral",
+      "news": "CLEAR",
+      "signal": "none",
+      "sig": "Waiting for candle close"
+    },
+    {
+      "sym": "XAUUSDm",
+      "price": "4830.37100",
+      "mtf": "bearish",
+      "news": "CLEAR",
+      "signal": "none",
+      "sig": "Waiting for candle close"
+    }
+  ]
+}
