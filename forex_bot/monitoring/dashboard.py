@@ -47,9 +47,30 @@ st.set_page_config(
     initial_sidebar_state="collapsed",
 )
 
+# Handle Theme State at the absolute top
+if "theme" not in st.session_state:
+    st.session_state.theme = "dark"
+
+# Robust Query Param Handling
+try:
+    # Handle both new st.query_params and old st.experimental_get_query_params
+    q_params = st.query_params
+    if "theme" in q_params:
+        # Get safely - handle list vs string
+        val = q_params["theme"]
+        if isinstance(val, list): val = val[0]
+        new_theme = str(val).lower()
+        if new_theme in ["dark", "light"] and new_theme != st.session_state.theme:
+            st.session_state.theme = new_theme
+            st.rerun()
+except:
+    pass
+
 # CSS Variables for Dark/Light Mode
 def get_theme_css(theme):
-    if theme == "light":
+    # Ensure theme is a string and lowercased
+    theme_str = str(theme).lower()
+    if theme_str == "light":
         return """
         :root {
             --color-background-primary: #f5f6f8;
@@ -93,10 +114,6 @@ def get_theme_css(theme):
             --color-border-tertiary: #2a2d3e;
         }
         """
-
-# Theme State
-if "theme" not in st.session_state:
-    st.session_state.theme = "dark"
 
 # Apply Global CSS Variables & Streamlit Overrides
 st.markdown(f"""
@@ -1169,8 +1186,12 @@ body {{
         </div>
       </div>
       <div class="footer-col" style="text-align: right;">
-        <h4>Premium Suite</h4>
-        <p style="font-size: 8px; opacity: 0.6; line-height: 1.2;">Version 2.4.0-stable<br>Build: 20260319</p>
+        <h4>Appearance</h4>
+        <a href="/?theme={'light' if st.session_state.theme == 'dark' else 'dark'}" target="_parent" class="btn" style="text-decoration: none; padding: 8px 15px; font-size: 11px; display: inline-flex; align-items: center; gap: 8px; color: var(--color-text-primary); background: var(--color-background-tertiary); border: 1px solid var(--color-border-tertiary); border-radius: 5px;">
+          <span>{ '☀️' if st.session_state.theme == 'dark' else '🌙' }</span> 
+          <span>{'Light' if st.session_state.theme == 'dark' else 'Dark'} Mode</span>
+        </a>
+        <p style="font-size: 8px; opacity: 0.6; line-height: 1.2; margin-top: 10px;">Version 2.4.0-stable<br>Build: 20260319</p>
       </div>
     </div>
   </footer>
@@ -1206,52 +1227,5 @@ with st.sidebar:
     if st.button("🔄 Manual Refresh"):
         st.rerun()
 
-# Floating Theme Toggle (Fixed Position at bottom right)
-# We style a Streamlit button to look like it's in the footer
-st.markdown(f"""
-    <style>
-        /* Target the div containing the floating button */
-        .floating-theme-toggle {{
-            position: fixed;
-            bottom: 25px;
-            right: 25px;
-            z-index: 9999;
-            background: var(--color-background-secondary);
-            border: 1px solid var(--color-border-tertiary);
-            border-radius: 50px;
-            padding: 2px 12px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            transition: all 0.2s;
-        }}
-        .floating-theme-toggle:hover {{
-            transform: translateY(-2px);
-            border-color: var(--color-text-info);
-        }}
-        /* Use a custom style to make the Streamlit button inside look invisible but clickable */
-        .floating-theme-toggle button {{
-            background: transparent !important;
-            border: none !important;
-            color: var(--color-text-primary) !important;
-            font-size: 11px !important;
-            font-weight: 600 !important;
-            padding: 6px 0 !important;
-            box-shadow: none !important;
-        }}
-    </style>
-    <div class="floating-theme-toggle">
-        <span style="font-size: 14px;">{ '🌙' if st.session_state.theme == 'dark' else '☀️' }</span>
-    </div>
-""", unsafe_allow_html=True)
-
-# Add the button in a container that we will position
-with st.container():
-    # We use a custom class for the container
-    st.markdown('<div class="floating-theme-toggle-container" style="position: fixed; bottom: 25px; right: 25px; z-index: 10000;">', unsafe_allow_html=True)
-    if st.button(f"{'Switch to Light' if st.session_state.theme == 'dark' else 'Switch to Dark'}", key="floating_theme_btn"):
-        st.session_state.theme = "light" if st.session_state.theme == "dark" else "dark"
-        st.rerun()
-    st.markdown('</div>', unsafe_allow_html=True)
+# Theme is handled via query parameters and the footer link
 
