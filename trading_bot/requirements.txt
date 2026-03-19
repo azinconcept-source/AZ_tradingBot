@@ -1,7 +1,0 @@
-ccxt
-pandas
-ta
-sqlalchemy
-psycopg2-binary
-aiohttp
-python-dotenv
